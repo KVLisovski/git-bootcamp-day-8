@@ -8,8 +8,8 @@
 
 | Что | URL |
 |-----|-----|
-| Репозиторий | [FIXME: https://github.com/.../git-bootcamp-day-8] |
-| Issue | [FIXME: https://github.com/.../git-bootcamp-day-8/issues/N] |
+| Репозиторий | https://github.com/KVLisovski/git-bootcamp-day-8 |
+| Issue | https://github.com/KVLisovski/git-bootcamp-day-8/issues/1 |
 | Pull Request | [FIXME: https://github.com/.../git-bootcamp-day-8/pull/N] |
 
 ### Скриншоты (обязательные)
